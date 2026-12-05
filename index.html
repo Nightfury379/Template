@@ -36,7 +36,7 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas
 <div class="top"><div class="badge">SUNFLOWER • POINT-LINES</div><button class="btn" id="resetBtn">Reset</button></div>
 <div class="bot"><div class="msg" id="dedicationText"></div><div class="hint">Drag to rotate 360° • Pinch to zoom • Double-tap to shimmer</div></div>
 <script>
-const PASSCODE = "0521", LOCK_HINT = "Enter the 4-digit code", MESSAGE = "For Ayila — a sunflower that never fades";
+const PASSCODE = "0512", LOCK_HINT = "Enter your birthday (DDMM)", MESSAGE = "For Ayila — a sunflower that never fades";
 document.getElementById('dedicationText').textContent = MESSAGE;
 const showErr=m=>{const e=document.getElementById('err');e.style.display='block';e.textContent+=m+'\n';};
 let burst=0,intro=1,aCtx=null;
